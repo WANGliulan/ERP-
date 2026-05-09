@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.python-version
+.venv/
+venv/
+env/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Build artifacts
+build/
+build_new/
+dist/
+dist_new/
+*.spec
+*.zip
+
+# Local runtime data
+orders.db
+*.db
+pushed_orders.txt
+*.xlsx
+*.csv
+
+# Browser profiles
+chrome_profile/
+edge_profile/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Optional local assets
+new/
